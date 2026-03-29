@@ -1,0 +1,14 @@
+
+*.exe
+*.out
+
+bin/
+build/
+
+*.test
+
+vendor/
+
+.vscode/
+
+.DS_Store
